@@ -3,3 +3,7 @@
 <img width="1271" height="81" alt="tumblr_969a8eaefc9eb66ad3c01cc70421e0ae_9831ab51_1280" src="https://github.com/user-attachments/assets/1a5ae070-bbb9-49d2-95b0-5aac1e9c505e" />
 
 
+       𝐼NTRO♡
+
+         ˚ ༘♡ ⋆｡˚ call me Mae or Elle 
+         if close 
